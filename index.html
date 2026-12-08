@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link
+  rel="stylesheet"
+  href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+>
+    <link rel="stylesheet" href="./main.css">
+  </head>
+  <body>
+<header>
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">SuhaibSaleh</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+   <svg xmlns="http://www.w3.org/2000/svg" height="25" width="25" viewBox="0 0 512 512"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path fill="rgb(27, 189, 54)" d="M256 512a256 256 0 1 0 0-512 256 256 0 1 0 0 512zM224 160a32 32 0 1 1 64 0 32 32 0 1 1 -64 0zm-8 64l48 0c13.3 0 24 10.7 24 24l0 88 8 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-80 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l24 0 0-64-24 0c-13.3 0-24-10.7-24-24s10.7-24 24-24z"/></svg>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+      
+       
+        <li class="nav-item">
+          <a class="nav-link " href="#Portfolio">Portfolio</a>
+        </li>
+       
+        <li class="nav-item">
+          <a class="nav-link" href="#">Contact</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">About</a>
+        </li>
+       
+          </a>
+         
+      </ul>
+    
+    </div>
+  </div>
+</nav>
+    <div id="carouselExampleCaptions" class="carousel slide vh-100 bg-dark">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner text-white h-100">
+    <div class="carousel-item  active h-100" style="background-image:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url('./hero-carousel-2.jpg');" >
+<div class="carousel-caption d-flex justify-content-center align-items-center  h-100">
+    <div class="carousel-box">
+ <h2>We are professional</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+    <button class="btn btn-outline-main">Read More</button>  
+    </div>
+
+</div>
+       
+    </div>
+    <div class="carousel-item  h-100" style="background-image: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url('./hero-carousel.jpg');" >
+<div class="carousel-caption d-flex justify-content-center align-items-center  h-100">
+    <div class="carousel-box">
+ <h2>We are professional</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+    <button class="btn btn-outline-main">Read More</button>  
+    </div>
+
+</div>
+      
+    </div>
+    <div class="carousel-item  h-100" style="background-image: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url('./main.jpg');" >
+<div class="carousel-caption d-flex justify-content-center align-items-center  h-100">
+    <div class="carousel-box">
+ <h2>We are professional</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+    <button class="btn btn-outline-main">Read More</button>  
+    </div>
+
+</div>
+      
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+</header>
+<main>
+    <section id="Portfolio" class="portfolio bg-light  " data-aos="fade-up">
+        <div class="container">
+            <div class="title text-center">
+<h2 class="text-uppercase fw-bold  text-main">portfolio</h2>
+        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+            </div>
+  
+<ul class="nav nav-pills mb-3 justify-content-center   " id="pills-tab" role="tablist">
+  <li class="nav-item bg-white" role="presentation">
+    <button class="nav-link active text-dark" id="pills-all-tab" data-bs-toggle="pill" data-bs-target="#pills-all" type="button" role="tab" aria-controls="pills-all" aria-selected="true">All</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link text-dark" id="pills-app-tab" data-bs-toggle="pill" data-bs-target="#pills-app" type="button" role="tab" aria-controls="pills-app" aria-selected="false">App</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link text-dark" id="pills-card-tab" data-bs-toggle="pill" data-bs-target="#pills-card" type="button" role="tab" aria-controls="pills-card" aria-selected="false">Card</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link text-dark" id="pills-web-tab" data-bs-toggle="pill" data-bs-target="#pills-web" type="button" role="tab" aria-controls="pills-web" aria-selected="false">Web</button>
+  </li>
+ 
+</ul>
+
+<div class="tab-content" id="pills-tabContent">
+  <div class="tab-pane fade show active" id="pills-all" role="tabpanel" aria-labelledby="pills-all-tab" tabindex="0">
+<div class="row g-3">
+    <div class="col-lg-3 col-md-4">
+        <div class="portfolio-item">
+    <img src="./images/portfolio/masonry-portfolio-1.jpg" class="img-fluid"/>
+</div>
+    </div>
+    <div class="col-lg-3 col-md-4">
+        <div class="portfolio-item">
+    <img src="./images/portfolio/masonry-portfolio-2.jpg" class="img-fluid"/>
+</div>
+    </div>
+    <div class="col-lg-3 col-md-4">
+        <div class="portfolio-item">
+    <img src="./images/portfolio/masonry-portfolio-3.jpg" class="img-fluid"/>
+</div>
+    </div>
+    <div class="col-lg-3 col-md-4">
+        <div class="portfolio-item">
+    <img src="./images/portfolio/masonry-portfolio-4.jpg" class="img-fluid"/>
+</div>
+    </div>
+    <div class="col-lg-3 col-md-4">
+        <div class="portfolio-item">
+    <img src="./images/portfolio/masonry-portfolio-5.jpg" class="img-fluid"/>
+</div>
+    </div>
+    <div class="col-lg-3 col-md-4">
+        <div class="portfolio-item">
+    <img src="./images/portfolio/masonry-portfolio-6.jpg" class="img-fluid"/>
+</div>
+    </div>
+    <div class="col-lg-3 col-md-4">
+        <div class="portfolio-item">
+    <img src="./images/portfolio/masonry-portfolio-7.jpg" class="img-fluid"/>
+</div>
+    </div>
+    <div class="col-lg-3 col-md-4">
+        <div class="portfolio-item">
+    <img src="./images/portfolio/masonry-portfolio-8.jpg" class="img-fluid"/>
+</div>
+    </div>
+    <div class="col-lg-3 col-md-4">
+        <div class="portfolio-item">
+    <img src="./images/portfolio/masonry-portfolio-9.jpg" class="img-fluid"/>
+</div>
+    </div>
+</div>
+
+  </div>
+
+  <div class="tab-pane fade" id="pills-app" role="tabpanel" aria-labelledby="pills-app-tab" tabindex="0">
+
+<div class="row g-3">
+    <div class="col-lg-3 col-md-4">
+        <div class="portfolio-item">
+    <img src="./images/portfolio/masonry-portfolio-1.jpg" class="img-fluid"/>
+</div>
+    </div>
+    <div class="col-lg-3 col-md-4">
+        <div class="portfolio-item">
+    <img src="./images/portfolio/masonry-portfolio-2.jpg" class="img-fluid"/>
+</div>
+    </div>
+    <div class="col-lg-3 col-md-4">
+        <div class="portfolio-item">
+    <img src="./images/portfolio/masonry-portfolio-3.jpg" class="img-fluid"/>
+</div>
+    </div>
+    
+
+
+  </div>
+  </div>
+
+  <div class="tab-pane fade" id="pills-card" role="tabpanel" aria-labelledby="pills-card-tab" tabindex="0">
+    <div class="row g-3">
+    
+    
+    <div class="col-lg-3 col-md-4">
+        <div class="portfolio-item">
+    <img src="./images/portfolio/masonry-portfolio-8.jpg" class="img-fluid"/>
+</div>
+    </div>
+    <div class="col-lg-3 col-md-4">
+        <div class="portfolio-item">
+    <img src="./images/portfolio/masonry-portfolio-9.jpg" class="img-fluid"/>
+</div>
+    </div>
+  </div>
+  
+  </div>
+ 
+</div>
+  
+  <div class="tab-pane fade" id="pills-web" role="tabpanel" aria-labelledby="pills-web-tab" tabindex="0">
+    <div class="row g-3">
+    
+    
+    <div class="col-lg-3 col-md-4">
+        <div class="portfolio-item">
+    <img src="./images/portfolio/masonry-portfolio-8.jpg" class="img-fluid"/>
+</div>
+    </div>
+    <div class="col-lg-3 col-md-4">
+        <div class="portfolio-item">
+    <img src="./images/portfolio/masonry-portfolio-9.jpg" class="img-fluid"/>
+</div>
+    </div>
+  </div>
+</div>
+</div>
+      </div>
+
+      
+    </section>
+ <section class="contact">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4">
+                <div class="address">
+                    <div class="address-info d-flex align-items-center gap-3">
+                           <svg xmlns="http://www.w3.org/2000/svg" height="25" width="25" viewBox="0 0 384 512"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path fill="rgb(27, 189, 54)" d="M0 188.6C0 84.4 86 0 192 0S384 84.4 384 188.6c0 119.3-120.2 262.3-170.4 316.8-11.8 12.8-31.5 12.8-43.3 0-50.2-54.5-170.4-197.5-170.4-316.8zM192 256a64 64 0 1 0 0-128 64 64 0 1 0 0 128z"/></svg>
+              <h2>Location:</h2>
+                    </div>
+                    
+              <address class="mt-2">A108 Adam Street, New York, NY 535022</address>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="address">
+                    <div class="address-info d-flex align-items-center gap-3">
+                           <svg xmlns="http://www.w3.org/2000/svg" height="25" width="25" viewBox="0 0 384 512"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path fill="rgb(27, 189, 54)" d="M0 188.6C0 84.4 86 0 192 0S384 84.4 384 188.6c0 119.3-120.2 262.3-170.4 316.8-11.8 12.8-31.5 12.8-43.3 0-50.2-54.5-170.4-197.5-170.4-316.8zM192 256a64 64 0 1 0 0-128 64 64 0 1 0 0 128z"/></svg>
+              <h2>Location:</h2>
+                    </div>
+                    
+              <address class="mt-2">A108 Adam Street, New York, NY 535022</address>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="address">
+                    <div class="address-info d-flex align-items-center gap-3">
+                           <svg xmlns="http://www.w3.org/2000/svg" height="25" width="25" viewBox="0 0 384 512"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path fill="rgb(27, 189, 54)" d="M0 188.6C0 84.4 86 0 192 0S384 84.4 384 188.6c0 119.3-120.2 262.3-170.4 316.8-11.8 12.8-31.5 12.8-43.3 0-50.2-54.5-170.4-197.5-170.4-316.8zM192 256a64 64 0 1 0 0-128 64 64 0 1 0 0 128z"/></svg>
+              <h2>Location:</h2>
+                    </div>
+                    
+              <address class="mt-2">A108 Adam Street, New York, NY 535022</address>
+                </div>
+            </div>
+        </div>
+        <form class="d-flex flex-column gap-3">
+            <div class="gruop d-flex gap-3">
+ <div class="name form-floating w-100">
+                <input type="text" id="name" class="form-control"/>
+                <label for="name">YourName</label>
+            </div>
+            <div class="email form-floating w-100">
+                <input type="email" id="email" class="form-control"/>
+                <label for="email">YourEmail</label>
+            </div>
+            </div>
+            <div class="message form-floating">
+                <textarea  class="form-control" id="message"></textarea>
+                <label for="message">Enter your Message</label>
+            </div>
+           <button class="btn btn-outline-main send">Send</button>
+        </form>
+    </div>
+ </section>
+</main>
+<h2>hello <span></span></h2>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+ <script src="./main.js"></script>
+ <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+ <script>
+  AOS.init({
+    duration: 1000,
+    once: false,
+    offset: 100,
+    easing: "ease-out"
+  });
+</script>
+</body>
+</html>
